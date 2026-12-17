@@ -1,31 +1,31 @@
 rank,name,slug,symbol,tvl,change_1d,change_7d,change_1m,category,chains
-1,Huma,huma,HUMA,362499164.18,-2.2,-6.04,0,Other,Solana|Ethereum|Stellar|Monad
-2,Ethena USDtb,ethena-usdtb,ENA,350380537.52,-0.02,9.84,0,Other,Ethereum|Solana
-3,Re,re,RE,269246965.64,-0.17,-33.8,0,Other,Ethereum|Base|Arbitrum|Avalanche
-4,RealT Tokens,realt-tokens,REG,155048671.43,-0.01,-0.03,0,Real Estate,xDai
-5,Theo Network thUSD,theo-network-thusd,-,127707173.16,-0.42,-1.8,0,Other,Ethereum
-6,Valos,valos,-,106896029.88,-0.02,0.04,0,Other,Monad
-7,Ember,ember,-,104872556.17,-0.5,3.76,0,Other,Ethereum|Sui|Base|Pharos|Monad
-8,R25,r25,-,102705612.39,0.09,-47.74,0,Other,Pharos|Sui
-9,Lofty,lofty,-,101453481.52,-0.02,-0.07,0,Other,Algorand
-10,USD AI,usd-ai,CHIP,97446355.58,-0.39,-22.51,0,Other,Arbitrum
-11,Frax USD,frax-usd,FRAX,85439877.01,-0.01,-0.95,0,Other,Ethereum
-12,Sky RWA,sky-rwa,SKY,79515530.12,4.43,17.67,0,Other,Ethereum
-13,Usual USD0,usual-usd0,USUAL,46167249.45,0.01,0.83,0,Other,Ethereum
-14,Brickken,brickken,BKN,42645075.02,-0.03,-0.09,0,Other,Binance|Ethereum|Base|Avalanche|Polygon
-15,KAIO,kaio,KAIO,32687945.99,-0.0,-4.54,0,Other,Sei|Immutable zkEVM|Aptos|Near|Avalanche
-16,GoldFinger,goldfinger,ART,23532109.16,-0.02,-0.07,0,Other,Binance
-17,Anemoy Capital,anemoy-capital,-,20336926.27,0.01,-24.65,0,Other,Ethereum|Base|Celo
-18,Paimon,paimon,-,14165551.62,-0.01,0.06,0,Other,Binance
-19,Defa By InvoiceMate,defa-by-invoicemate,-,12337839.24,0.0,-0.01,0,Other,Starknet|Stellar|ZIGChain
-20,Binaryx Platform,binaryx-platform,-,9007815.07,-0.02,-0.05,0,Other,Polygon
-21,stUSDT,stusdt,STUSDT,7231270.87,-1.39,-3.72,0,Other,Tron|Ethereum
-22,Kamui Finance,kamui-finance,-,6679940.48,-0.0,56.43,0,Other,Ethereum
-23,Solv RWA,solv-rwa,SOLV,5408816.37,-4.13,-9.89,0,Other,Binance|Mantle
-24,Mansory,mansory,MNSRY,5051970.62,0.0,-2.72,0,Other,Binance|Solana
-25,Nawa Protocol,nawa-protocol,-,3898708.16,-1.07,-1.84,0,Other,ZIGChain|Ethereum|CORE
-26,eva Markets,eva-markets,-,3672496.36,-0.02,-0.61,0,Other,Ethereum
-27,KUMA Protocol,kuma-protocol,-,2976690.3,-0.27,-1.39,0,Other,Ethereum|Linea|Polygon|Telos
-28,Kea Credit,kea-credit,-,2975875,0,0,0,Other,Hedera
-29,Exceed Finance exUSDC,exceed-finance-exusdc,-,2201407.23,4.79,16.08,0,Other,Solana
-30,ZTLN-P,ztln-p,-,2198090.98,-0.02,-0.06,0,Other,Ethereum
+1,Huma,huma,HUMA,371927775.19,2.56,-2.18,0,Other,Solana|Ethereum|Stellar|Monad
+2,Ethena USDtb,ethena-usdtb,ENA,351491507.82,0.32,9.77,0,Other,Ethereum|Solana
+3,Re,re,RE,269254710.74,0.0,-28.87,0,Other,Ethereum|Base|Arbitrum|Avalanche
+4,RealT Tokens,realt-tokens,REG,155048259.02,0.0,-0.03,0,Real Estate,xDai
+5,Theo Network thUSD,theo-network-thusd,-,127709628.96,0.0,-1.8,0,Other,Ethereum
+6,Valos,valos,-,106741721.81,-0.14,-0.13,0,Other,Monad
+7,Ember,ember,-,106151304.0,1.12,0.53,0,Other,Ethereum|Sui|Base|Pharos|Monad
+8,R25,r25,-,102726919.55,0.05,-47.74,0,Other,Pharos|Sui
+9,Lofty,lofty,-,101450434.32,-0.01,-0.07,0,Other,Algorand
+10,USD AI,usd-ai,CHIP,96812066.97,-0.65,-23.01,0,Other,Arbitrum
+11,Frax USD,frax-usd,FRAX,85358460.31,-0.38,-1.05,0,Other,Ethereum
+12,Sky RWA,sky-rwa,SKY,79691707.29,4.14,14.17,0,Other,Ethereum
+13,Usual USD0,usual-usd0,USUAL,46171037.48,0.01,0.83,0,Other,Ethereum
+14,Brickken,brickken,BKN,42646621.7,0.0,-0.08,0,Other,Binance|Ethereum|Base|Avalanche|Polygon
+15,KAIO,kaio,KAIO,32687292.9,-0.0,-0.01,0,Other,Sei|Immutable zkEVM|Aptos|Near|Avalanche
+16,GoldFinger,goldfinger,ART,23533366.46,0.01,-0.06,0,Other,Binance
+17,Anemoy Capital,anemoy-capital,-,20339803.93,0.01,-24.63,0,Other,Ethereum|Base|Celo
+18,Paimon,paimon,-,14167545.86,0.02,0.07,0,Other,Binance
+19,Defa By InvoiceMate,defa-by-invoicemate,-,12338021.97,0.0,-0.0,0,Other,Starknet|Stellar|ZIGChain
+20,Binaryx Platform,binaryx-platform,-,9009084.99,0.01,-0.04,0,Other,Polygon
+21,Kamui Finance,kamui-finance,-,6680504.72,0.01,18.85,0,Other,Ethereum
+22,Solv RWA,solv-rwa,SOLV,5620456.63,3.44,-3.68,0,Other,Binance|Mantle
+23,Mansory,mansory,MNSRY,5108068.2,0.93,-0.62,0,Other,Binance|Solana
+24,Nawa Protocol,nawa-protocol,-,3898614.65,0.02,-1.83,0,Other,ZIGChain|Ethereum|CORE
+25,eva Markets,eva-markets,-,3678320.99,0.16,-0.25,0,Other,Ethereum
+26,Kea Credit,kea-credit,-,2975875,0,0,0,Other,Hedera
+27,KUMA Protocol,kuma-protocol,-,2975210.54,-0.18,-1.31,0,Other,Ethereum|Linea|Polygon|Telos
+28,stUSDT,stusdt,STUSDT,2569425.25,-64.95,-65.78,0,Other,Tron|Ethereum
+29,Exceed Finance exUSDC,exceed-finance-exusdc,-,2201941.33,0.03,16.08,0,Other,Solana
+30,ZTLN-P,ztln-p,-,2198074.98,-0.0,-0.05,0,Other,Ethereum
